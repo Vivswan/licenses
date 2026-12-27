@@ -29,3 +29,4 @@ licenses: Canonical home of versioned software license texts
 
 - The markdown files are the product: versioned license texts, one directory per license, one per released version. A published `LICENSE.md` is immutable; a correction is a new version.
 - Never reflow a published license's text: its layout is canonical (`.markdownlint-cli2.yaml` is tuned to it, not the other way round).
+- A new version ships `LICENSE.diff` against the previous version, made from the license directory with `diff -u --label <prev>/LICENSE.md --label <new>/LICENSE.md <prev>/LICENSE.md <new>/LICENSE.md > <new>/LICENSE.diff`, so the labels carry no timestamps.

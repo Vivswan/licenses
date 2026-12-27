@@ -25,3 +25,6 @@ CLAUDE.md -text
 # below the END marker; they stay yours across every sync, and the
 # LAST matching line wins, so entries there override the managed ones.
 # END REPO-PLATFORM MANAGED
+
+# A unified diff's blank context lines are one space, not a whitespace error.
+*.diff -whitespace

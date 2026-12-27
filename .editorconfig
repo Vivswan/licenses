@@ -22,3 +22,7 @@ indent_style = tab
 # header - later sections override the managed rules above (and content
 # above BEGIN would sit before `root = true`, where sections are invalid).
 # END REPO-PLATFORM MANAGED
+
+# A unified diff's blank context lines are one space; trimming them breaks the patch.
+[*.diff]
+trim_trailing_whitespace = false

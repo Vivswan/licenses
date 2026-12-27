@@ -6,6 +6,7 @@ Each license lives in its own directory, one directory per released version:
 
 - `<license>/X.Y.Z/LICENSE.md` is the binding text, written once and never edited; a correction arrives as a new version.
 - `<license>/X.Y.Z/GUIDE.md` is its non-binding guide, clarified in place.
+- `<license>/X.Y.Z/LICENSE.diff` is the unified diff of the binding text from the previous version. The first version has none.
 - The version a repository's `LICENSE.md` links by canonical URL is the text that governs that repository.
 
 Current licenses:
