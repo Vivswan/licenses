@@ -2,6 +2,13 @@
 
 Version history of the Individual and Small Organization License. Each version is immutable once published; every entry links to its text.
 
+## [1.2.0](./1.2.0/LICENSE.md) - 2026-12-27
+
+Fixes the small-organization income threshold and shortens the summary table. Nothing else changed.
+
+- Small Organization License: the income threshold is a fixed 10,000,000 USD. Versions 1.0.0 and 1.1.0 adjusted it for inflation from the 2026 US CPI-U annual average.
+- Summary: each table cell is a short phrase, and the conditions moved to numbered notes under the table. No change in meaning.
+
 ## [1.1.0](./1.1.0/LICENSE.md) - 2026-09-06
 
 Closes five gaps found in a review of the 1.0.0 text. Nothing else changed.

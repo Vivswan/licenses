@@ -7,7 +7,8 @@ body:
     attributes:
       label: Which text
       options:
-        - Individual and Small Organization License 1.1.0 (current)
+        - Individual and Small Organization License 1.2.0 (current)
+        - Individual and Small Organization License 1.1.0
         - Individual and Small Organization License 1.0.0
         - A new license text
     validations:
